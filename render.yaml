@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: csc207-grade-api-services
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: sh start.sh
+    envVars:
+      - key: MONGO_DB_CONNECTION_STRING
+        sync: false
+      - key: SUPER_TOKEN
+        sync: false
+      - key: MONGO_DB_NAME
+        value: grade-apis-2026-summer

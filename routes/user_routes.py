@@ -89,10 +89,10 @@ def get_my_data():
 
 
 # For TAs or instructors to get all data.
-# See the SUPER_TOKEN from config.py. By default it is ilovecsc207
+# See the SUPER_TOKEN Render environment variable or your local config.py.
 @user_apis.route('/getAllData', methods=['GET'])
 def get_all_data():
-    from config import SUPER_TOKEN
+    from settings import SUPER_TOKEN
     token = request.headers.get('token') if 'token' in request.headers else None
     # check if token equals to SUPER_TOKEN
 

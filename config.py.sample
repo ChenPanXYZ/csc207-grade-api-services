@@ -1,3 +1,6 @@
 MONGO_DB_CONNECTION_STRING=
+MONGO_DB_NAME=grade-apis-2026-summer
 SUPER_TOKEN=
+
+# Optional. If omitted, settings.py uses the default public endpoint list.
 APIS_WITHOUT_TOKENS = ['user_apis.signUp', 'team_apis.get_all_teams', 'user_apis.getAllData', 'user_apis.create_user', 'user_apis.change_password', 'user_apis.checkIfUserExists', 'user_apis.get_user']
