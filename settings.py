@@ -64,3 +64,8 @@ MONGO_DB_NAME = _env("MONGO_DB_NAME") or _legacy_config_value(
     "MONGO_DB_NAME",
     "grade-apis-2026-summer",
 )
+SUPER_TOKEN = _required_setting("SUPER_TOKEN")
+APIS_WITHOUT_TOKENS = _list_setting(
+    "APIS_WITHOUT_TOKENS",
+    DEFAULT_APIS_WITHOUT_TOKENS,
+)
