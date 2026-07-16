@@ -1,7 +1,7 @@
-from config import MONGO_DB_CONNECTION_STRING
+from settings import MONGO_DB_CONNECTION_STRING, MONGO_DB_NAME
 from pymongo import MongoClient
 client = MongoClient(MONGO_DB_CONNECTION_STRING)
-db = client['grade-apis']
+db = client[MONGO_DB_NAME]
 USER = db['users']
 GRADE = db['grades']
 TEAM = db['teams']

@@ -1,6 +1,6 @@
 from flask_limiter import Limiter
 from flask import request, abort
-from config import APIS_WITHOUT_TOKENS
+from settings import APIS_WITHOUT_TOKENS
 
 # implement rate limit.
 def get_client_key():

@@ -16,7 +16,7 @@ from routes.user_routes import user_apis
 from routes.user_password_routes import user_password_apis
 
 from connection import USER, GRADE, TEAM
-from config import APIS_WITHOUT_TOKENS
+from settings import APIS_WITHOUT_TOKENS
 
 app = Flask(__name__)
 

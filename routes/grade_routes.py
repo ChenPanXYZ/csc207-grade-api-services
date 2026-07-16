@@ -31,10 +31,16 @@ def get_grade():
                 "course": course
             })
             if not the_doc:
-                return {
-                    "status_code": 404,
-                    "message": "Grade not found or at least one of your teammates doesn't have the grade for this course (double check with your teammates on what course names they used to log)"
-                }, 404
+                if request.args.get('username') is None or request.args.get('username') == "":
+                    return {
+                        "status_code": 404,
+                        "message": "Grade not found. You haven't logged your grade for this course yet. Please log your grade for this course first."
+                    }, 404
+                else:
+                    return {
+                        "status_code": 404,
+                        "message": "Grade not found or at least one of your teammates doesn't have the grade for this course (double check with your teammates on what course names they used to log)"
+                    }, 404
             return {
                 "status_code": 200,
                 "message": "Grade retrieved successfully",
